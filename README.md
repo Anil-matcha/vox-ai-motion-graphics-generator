@@ -1,177 +1,258 @@
-# Nano Banana 3 API — Python Client and Image Generation Examples
+<div align="center">
 
-[![Powered by MuAPI](https://img.shields.io/badge/Powered%20by-MuAPI-6366f1?style=flat-square)](https://muapi.ai)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
+<h1 align="center">Vox AI Motion Graphics Generator</h1>
+<h3 align="center">Turn any topic into a finished Vox-style paper-collage explainer video</h3>
 
-Generate and edit images with the Nano Banana API through MuAPI. This repository includes a small Python client, runnable text-to-image and image-edit examples, and copy-paste cURL requests. MuAPI uses an asynchronous submit-and-poll workflow, so generation jobs return a request ID before the image is ready.
+<p align="center">
+  <img src="https://img.shields.io/badge/🐍Python-3.10+-00d9ff?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e">
+  <img src="https://img.shields.io/badge/🎬ffmpeg-Powered-ff6b6b?style=for-the-badge&logo=ffmpeg&logoColor=white&labelColor=1a1a2e">
+  <img src="https://img.shields.io/badge/License-MIT-4ecdc4?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=1a1a2e">
+</p>
 
-Nano Banana 3 remains unconfirmed and is not currently available through Muapi. This page tracks its status; the runnable examples use the live Nano Banana Pro routes until a Nano Banana 3 endpoint and request schema are published.
+<p align="center">
+  <img src="https://img.shields.io/badge/Agent_Skill-Claude_Code_·_Codex-7c3aed?style=for-the-badge&logoColor=white&labelColor=1a1a2e">
+  <img src="https://img.shields.io/badge/One_Key-Setup-FFC107?style=for-the-badge&logoColor=white&labelColor=1a1a2e">
+</p>
 
-## Related Projects
+</div>
 
-- [Nano Banana 3 API watchlist](https://muapi.ai/nano-banana-3) — current availability status.
-- [Nano Banana API](https://muapi.ai/nano-banana-api) — live family models, API details, and pricing.
-- [MuAPI API reference](https://muapi.ai/docs/api-reference)
-- [MuAPI API keys](https://muapi.ai/access-keys)
-- [GPT Image 3 API](https://github.com/Anil-matcha/GPT-Image-3-API) — related image generation and editing examples.
-- [Awesome AI Image Models](https://github.com/Anil-matcha/awesome-ai-image-models) — compare image models and API providers.
-- [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — generative-media tools and workflows.
-- [Nano Banana MCP](https://github.com/Anil-matcha/nano-banana-3-mcp) — call the live Pro routes from MCP clients.
-- [Nano Banana ComfyUI](https://github.com/Anil-matcha/nano-banana-3-comfyui) — ComfyUI nodes for the live Pro routes.
-- [Nano Banana n8n](https://github.com/Anil-matcha/nano-banana-3-n8n) — n8n node source for the live Pro routes.
-- [Neon Banana API and integrations](https://github.com/Anil-matcha/neon-banana-api) — related guide and MCP, ComfyUI, and n8n repos for Muapi's live Pro routes.
+---
 
-## Features
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=chK_pnV1wqQ">
+    <img src="https://i.ytimg.com/vi/chK_pnV1wqQ/maxresdefault.jpg" alt="Vox AI Motion Graphics Generator video" width="640">
+  </a>
+</p>
 
-- Nano Banana Pro text-to-image generation.
-- Nano Banana Pro Edit instruction-based image editing.
-- Aspect-ratio and 1K, 2K, or 4K resolution options.
-- A reusable Python client with task polling and error handling.
-- Equivalent cURL requests for direct REST API use.
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=chK_pnV1wqQ"><b>📺 Watch the Vox AI Motion Graphics Generator in action →</b></a>
+</p>
 
-## Installation
+### 🚨 The problem with making explainer videos today:
+- ❌ **Fragmented workflow** — separate tools for scripting, image gen, animation, voice-over, music, and captions
+- ❌ **No narrative structure** — raw text-to-video models don't understand story arcs, hooks, or pacing
+- ❌ **Inconsistent look** — the collage aesthetic drifts from shot to shot
+- ❌ **Hours of manual editing** — stitching, ducking music, and burning captions by hand
 
+### 💡 The solution:
+🎬 **Screenwriter**, **Collage Artist**, **Animator**, and **Editor** — all in one automated pipeline.
+
+Type one topic. The agent writes the story beats, renders each beat as a torn-paper collage poster, animates it, adds a narrator voice-over, music, and burned-in captions — then stitches everything into a finished `final.mp4`. You stay in control with just **two approval gates**: the story beat map and the visual theme.
+
+---
+
+<p align="center">
+  <a href="https://github.com/Anil-matcha/awesome-generative-ai-apps">
+    <img src="https://img.shields.io/badge/Part%20of-Awesome%20Generative%20AI%20Apps-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="Awesome Generative AI Apps">
+  </a>
+</p>
+
+> 🎨 **[Explore 50+ more open-source AI apps →](https://github.com/Anil-matcha/awesome-generative-ai-apps)**
+
+## 🎥 Demo
+
+https://github.com/user-attachments/assets/3db826d1-3271-4e8a-b4d0-a843013e67c7
+
+> One topic in, a fully narrated & captioned Vox-style collage video out. ([download the demo](https://raw.githubusercontent.com/Anil-matcha/vox-ai-motion-graphics-generator/main/assets/demo.mp4))
+
+> *"Make me a 15-second Vox-style collage video on the history of coffee."* → a styled `final.mp4`, fully narrated and captioned.
+
+### 📽️ Generated Showcase Videos (Playable Demo Videos)
+
+Below are end-to-end videos generated using the pipeline:
+
+<div align="center">
+
+https://github.com/user-attachments/assets/d9b3e85b-2f4a-4c64-9692-747f085dfd28
+
+<b>▶ "History of Coffee (Ethiopia 850 AD)" · 5s (B-roll Film)</b>
+
+<br/><br/>
+
+https://github.com/user-attachments/assets/6628b678-78ff-481a-bc39-d7098ec1f2fe
+
+<b>▶ "Cold Brew Product Ad" · 5s (C-roll Film)</b>
+
+</div>
+
+<br/>
+
+| Mode | Film Title | Topic / Subject | Playable Video Link | Keyframe Poster | Motion Model | Narration Voice |
+|---|---|---|---|---|---|---|
+| **B-roll** | **☕ History of Coffee** | *Ethiopia 850 AD* | [Play Video](https://github.com/user-attachments/assets/d9b3e85b-2f4a-4c64-9692-747f085dfd28) (`out/demo/final.mp4`) | `out/demo/keyframes/kf_1a.jpg` | `veo3.1-image-to-video` | MiniMax TTS (`Q19bea09caa6IRAeW7`) |
+| **C-roll** | **🍾 Cold Brew Product Ad** | *Artisanal Cold Brew Bottle* | [Play Video](https://github.com/user-attachments/assets/6628b678-78ff-481a-bc39-d7098ec1f2fe) (`out/demo-croll/final.mp4`) | `out/demo-croll/keyframes/kf_1.jpg` | `veo3.1-image-to-video` | MiniMax TTS (`Q19bea09caa6IRAeW7`) |
+
+> 🎬 **Generated Assets Summary:**
+> - ☕ **B-roll (History of Coffee):**
+>   - 📹 **Video:** [Play Video](https://github.com/user-attachments/assets/d9b3e85b-2f4a-4c64-9692-747f085dfd28) (`out/demo/final.mp4`) \| 🖼️ **Poster:** `out/demo/keyframes/kf_1a.jpg` \| 📹 **Clip:** `out/demo/clips/clip_1a.mp4` \| 🎙️ **Voice:** `out/demo/audio/narr_1.mp3` \| 🎵 **BGM:** `out/demo/audio/bgm.mp3`
+> - 🍾 **C-roll (Cold Brew Product Anchor):**
+>   - 📹 **Video:** [Play Video](https://github.com/user-attachments/assets/6628b678-78ff-481a-bc39-d7098ec1f2fe) (`out/demo-croll/final.mp4`) \| 📸 **Anchor Photo:** `out/demo-croll/anchor_photo.jpg` \| 🖼️ **Poster:** `out/demo-croll/keyframes/kf_1.jpg` \| 📹 **Clip:** `out/demo-croll/clips/clip_1.mp4` \| 🎙️ **Voice:** `out/demo-croll/audio/narr_1.mp3` \| 🎵 **BGM:** `out/demo-croll/audio/bgm.mp3`
+
+---
+
+## 📑 Table of Contents
+
+- [✨ Key Features](#-key-features)
+- [🎨 The Look](#-the-look)
+- [🔄 How It Works](#-how-it-works)
+- [🧩 Models](#-models)
+- [🚀 Quick Start](#-quick-start)
+- [🛠️ Project Structure](#️-project-structure)
+- [🔗 Related Projects](#-related-projects)
+
+---
+
+## ✨ Key Features
+
+- **3 Input Modalities (A-roll, B-roll, C-roll)**:
+  - **B-roll (Topic → Film)** — a single one-line prompt produces a complete, captioned, narrated video
+  - **A-roll (Talking-Head Video → Collage)** — segment a presenter video with ASR (`openai-whisper`) and re-style into paper-collage while keeping real face, gestures, and lip-sync
+  - **C-roll (Single Photo / Product → Anchored Collage)** — cut out a selfie or product shot as a photographic sticker and build animated collage posters around it
+- **Authentic Vox collage aesthetic** — torn paper, cutouts, tape, halftone dots, newspaper clippings, bold flat color, big headlines
+- **Story-first** — picks a narrative arc (timeline, problem-agitate-solution, how-it-works…) and writes a hook-led beat map before generating anything
+- **Style bake-off** — renders the same beat in 3–4 themes so you pick the look before committing
+- **Living-poster motion** — animates each collage keyframe into dynamic motion with Google Veo 3.1
+- **Voice + music + captions** — narration (TTS or voice cloning), background music ducked under the voice, and burned-in captions, all automated
+- **Two human gates, everything else automated** — approve the beat map, pick the theme; the pipeline handles the rest
+- **Agent-native** — a self-contained skill any coding agent (Claude Code, Codex, Antigravity, …) can read and run
+- **One API key + ffmpeg** — no cluster of accounts to wire up
+
+---
+
+## 🎨 The Look
+
+The aesthetic is the modern editorial **paper-collage** popularized by Vox explainers and creators like Stav Zilber and rom1trs: hand-cut paper cutouts, torn edges, tape, halftone dots, newspaper clippings, bold flat colors per beat, and big cutout headlines — brought to life with dynamic motion, a narrator voice-over, music, and burned-in captions.
+
+The collage look is born in the **image** step (each beat is a finished collage *poster*), and the **motion** is added after — so the DNA of the style is locked in before anything moves.
+
+---
+
+## 🔄 How It Works
+
+A single topic, video, or photo flows through the pipeline driven by `beats.json` under `out/<project>/`:
+
+```
+topic / video / photo
+  │
+  ├─ 1. Beat Map        Pick a narrative arc → write beats.json          ◀── GATE 1: approve the beat map
+  ├─ 2. Style Bake-Off  Render the same beat in 3–4 themes               ◀── GATE 2: pick the look
+  ├─ 3. Keyframes       One collage poster per beat (nano-banana-2 / flux-dev)
+  ├─ 4. Motion          Animate each poster into a clip (veo3.1-image-to-video)
+  ├─ 5. Voice & Music   Narration (minimax-speech-2.6) + BGM (suno-create-music)
+  ├─ 6. Assemble        Stitch clips, duck music, burn captions (ffmpeg)
+  └─ final.mp4
+```
+
+### 3 Modalities:
+- **B-roll (Topic → Film):** Topic in → script → keyframe posters → Veo 3.1 motion → TTS narration + Suno music → `final.mp4`.
+- **A-roll (Talking-Head → Collage):** Presenter video in → Whisper ASR beat segmentation → video-edit restyling → audio remuxing → `final.mp4`.
+- **C-roll (Photo / Product → Collage):** Product photo in → photographic sticker cutout → anchored collage posters → Veo 3.1 motion → cloned voice → `final.mp4`.
+
+---
+
+## 🧩 Models
+
+| Pipeline Job | Model Endpoint |
+| :--- | :--- |
+| **Keyframes / Collage Posters** | `nano-banana-2` / `flux-dev` |
+| **Motion / Animation** | `veo3.1-image-to-video` / `veo3.1-fast-image-to-video` / `runway-image-to-video` |
+| **Re-style Talking-Head (A-roll)** | `gemini-omni-video-edit` / `veo3.1-image-to-video` |
+| **Anchor Photo in Collage (C-roll)** | `nano-banana-2` / `flux-dev` |
+| **Narration (TTS)** | `minimax-speech-2.6-turbo` |
+| **Voice Cloning (C-roll)** | `minimax-voice-clone` |
+| **Background Music** | `suno-create-music` |
+| **Audio Transcription (A-roll ASR)** | `openai-whisper` |
+| **Background Removal** | `remove-background` |
+
+---
+
+## 🚀 Quick Start
+
+**1. Install local dependencies**
+- **ffmpeg** + **ffprobe** (`brew install ffmpeg` on macOS / `choco install ffmpeg` on Windows)
+- **Python 3** with **Pillow** (`pip install pillow`)
+
+**2. Configure environment keys**
 ```bash
-git clone https://github.com/Anil-matcha/Nano-Banana-3-API.git
-cd Nano-Banana-3-API
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-export MUAPI_API_KEY="your_muapi_api_key"
+export MUAPI_API_KEY="your-api-key"     # image / video / voice / music models — key from muapi.ai
+export OPENAI_API_KEY="your-openai-key"  # story planning & ASR
 ```
 
-The examples require Python 3.9+ and `requests`. You can also copy `.env.example` to `.env` and load it with your preferred environment-variable tool.
+**3. Run Pipeline via Agent or CLI:**
 
-## Text-to-image
+#### Mode 1: B-roll (Topic → Film)
+Ask your coding agent:
+> *"Make me a 15-second Vox-style collage video introducing the history of coffee."*
 
-Run the included example:
-
+Or run CLI scripts manually:
 ```bash
-python -m examples.generate
+python scripts/style_bakeoff.py out/my-topic american-retro,swiss-modern,punk-zine
+python scripts/keyframes.py out/my-topic
+python scripts/clips.py out/my-topic
+python scripts/audio.py out/my-topic
+python scripts/assemble.py out/my-topic
 ```
 
-Or call the client from your own script:
-
-```python
-from nano_banana_api import NanoBananaAPI
-
-api = NanoBananaAPI()  # Reads MUAPI_API_KEY from the environment
-job = api.generate(
-    prompt="A tiny glass greenhouse on a mossy forest floor, morning light",
-    aspect_ratio="1:1",
-    resolution="2k",
-)
-
-result = api.wait_for_completion(job["request_id"])
-print(result)
-```
-
-The result JSON includes the completed task status and generated image output URL.
-
-## Image editing
-
-Nano Banana Pro Edit takes an instruction and one or more publicly accessible source-image URLs. The endpoint accepts up to eight images.
-
-To run the included edit example, set a public input image URL:
-
+#### Mode 2: A-roll (Talking-Head Video → Collage)
 ```bash
-export MUAPI_INPUT_IMAGE_URL="https://example.com/source.jpg"
-python -m examples.edit
+python scripts/asr_beats.py out/my-aroll source_presentation.mp4
+python scripts/aroll_clips.py out/my-aroll
+python scripts/aroll_assemble.py out/my-aroll
 ```
 
-```python
-from nano_banana_api import NanoBananaAPI
-
-api = NanoBananaAPI()
-job = api.edit(
-    prompt="Keep the subject and composition; change the lighting to warm sunset",
-    images_list=["https://example.com/source.jpg"],
-    aspect_ratio="16:9",
-    resolution="2k",
-)
-result = api.wait_for_completion(job["request_id"])
-print(result)
-```
-
-For local files, first upload the image using MuAPI's [file upload endpoint](https://muapi.ai/docs/api-reference), then pass the returned URL in `images_list`.
-
-## cURL
-
-Text-to-image:
-
+#### Mode 3: C-roll (Single Photo / Product → Anchored Collage)
 ```bash
-curl -X POST "https://api.muapi.ai/api/v1/nano-banana-pro" \
-  -H "x-api-key: ${MUAPI_API_KEY}" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "prompt": "A tiny glass greenhouse on a mossy forest floor, morning light",
-    "aspect_ratio": "1:1",
-    "resolution": "1k"
-  }'
+python scripts/croll_keyframes.py out/my-croll
+python scripts/clips.py out/my-croll
+python scripts/audio.py out/my-croll
+python scripts/assemble.py out/my-croll
 ```
 
-Image edit:
+---
 
-```bash
-curl -X POST "https://api.muapi.ai/api/v1/nano-banana-pro-edit" \
-  -H "x-api-key: ${MUAPI_API_KEY}" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "prompt": "Keep the subject and composition; change the lighting to warm sunset",
-    "images_list": ["https://example.com/source.jpg"],
-    "aspect_ratio": "16:9",
-    "resolution": "2k"
-  }'
+## 🛠️ Project Structure
+
+```
+.
+├── SKILL.md            # full agent workflow + approval gates
+├── AGENTS.md           # entry point for coding agents (Claude Code, Codex, Antigravity)
+├── README.zh.md        # Chinese documentation
+├── scripts/            # one script per pipeline stage
+│   ├── muapi_client.py    # MuAPI client wrapper
+│   ├── provider.py        # task queue & status polling
+│   ├── style_bakeoff.py   # multi-theme style candidates
+│   ├── keyframes.py       # B-roll collage poster generator
+│   ├── clips.py           # B-roll video animator (Veo 3.1)
+│   ├── audio.py           # TTS narration & Suno music generator
+│   ├── text_overlay.py    # subtitle captions & watermark generator
+│   ├── assemble.py        # ffmpeg video assembly, ducking & composition
+│   ├── asr_beats.py       # A-roll Whisper ASR beat cutter
+│   ├── aroll_clips.py     # A-roll talking-head video restyler
+│   ├── aroll_assemble.py  # A-roll clip & audio remuxer
+│   └── croll_keyframes.py # C-roll photo sticker anchor generator
+├── references/         # prompt guide, beat/story library, voices
+└── examples/           # sample beats.json
 ```
 
-Both calls return a `request_id`. Poll the task result endpoint until its status is `completed` or `failed`:
+This is an **agent skill** — Claude Code auto-loads it from `SKILL.md`; Codex and other agents follow `SKILL.md` via `AGENTS.md`. Just ask for a *"vox video"* or a *"collage video."*
 
-```bash
-curl "https://api.muapi.ai/api/v1/predictions/REQUEST_ID/result" \
-  -H "x-api-key: ${MUAPI_API_KEY}"
-```
+---
 
-## API reference
+## 🔗 Related Projects
 
-Base URL: `https://api.muapi.ai/api/v1`
+- [MuAPI](https://muapi.ai) — Unified API for the image, video, speech, voice, and music models used by this pipeline.
+- [MuAPI video generation docs](https://muapi.ai/docs/video-generation) — API guidance for the image-to-video and text-to-video stages.
+- [MuAPI music and speech docs](https://muapi.ai/docs/music-and-speech) — API guidance for narration, voice cloning, and background-music generation.
+- [Open-AI-Micro-Drama-Generator](https://github.com/Anil-matcha/Open-AI-Micro-Drama-Generator) — agentic AI micro-drama video generator
+- [AI-B-roll](https://github.com/Anil-matcha/AI-B-roll) — auto-generate AI b-roll for your videos
+- [Text-To-Video-AI](https://github.com/SamurAIGPT/Text-To-Video-AI) — generate full videos from text
+- [AI-Youtube-Shorts-Generator](https://github.com/SamurAIGPT/AI-Youtube-Shorts-Generator) — auto-clip long videos into viral vertical shorts
+- [awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) — compare AI video models by API, price & speed
 
-| Workflow | Method and route | Required fields |
-| --- | --- | --- |
-| Text-to-image | `POST /nano-banana-pro` | `prompt` |
-| Image editing | `POST /nano-banana-pro-edit` | `prompt`, `images_list` |
-| Poll for result | `GET /predictions/{request_id}/result` | Path parameter `request_id` |
+---
 
-All requests use the `x-api-key` header. Submit endpoints accept JSON and return a request ID for polling.
+<div align="center">
 
-### Request parameters
+⭐ **Star this repo if it helped you** — and [explore 50+ more open-source AI apps →](https://github.com/Anil-matcha/awesome-generative-ai-apps)
 
-| Field | Generation | Editing | Values and limits |
-| --- | --- | --- | --- |
-| `prompt` | Required | Required | Text instruction describing the desired image |
-| `images_list` | — | Required | Array of 1–8 publicly accessible image URLs |
-| `aspect_ratio` | Optional | Optional | `1:1`, `3:4`, `4:3`, `9:16`, `16:9`, `3:2`, `2:3`, `5:4`, `4:5`, `21:9`; default `1:1` |
-| `resolution` | Optional | Optional | `1k`, `2k`, `4k`; default `1k` |
-
-See the [Nano Banana API page](https://muapi.ai/nano-banana-api) for the current route availability and pricing.
-
-## Asynchronous workflow
-
-1. Submit a generation or edit request with your API key.
-2. Save the returned `request_id`.
-3. Poll `/api/v1/predictions/{request_id}/result`, or use the Python client's `wait_for_completion` helper.
-4. On `completed`, read the generated image URL from the response. On `failed`, inspect the returned error details.
-
-For production workloads, poll from a background worker or use MuAPI webhooks where available instead of holding a web request open.
-
-## Errors and practical notes
-
-- `requests.raise_for_status()` raises an HTTP error for rejected submissions or polling requests.
-- A completed HTTP request only means the task was accepted; continue polling until the task reaches a terminal status.
-- Source image URLs must be reachable by MuAPI. Upload local images first.
-- Keep `MUAPI_API_KEY` in an environment variable or secret store; do not commit credentials.
-- Confirm current endpoint availability, accepted values, and pricing on the live [Nano Banana API page](https://muapi.ai/nano-banana-api).
-
-## License
-
-MIT. See [LICENSE](LICENSE).
+</div>
