@@ -20,6 +20,7 @@ Nano Banana 3 remains unconfirmed and is not currently available through Muapi. 
 - [Nano Banana MCP](https://github.com/Anil-matcha/nano-banana-3-mcp) — call the live Pro routes from MCP clients.
 - [Nano Banana ComfyUI](https://github.com/Anil-matcha/nano-banana-3-comfyui) — ComfyUI nodes for the live Pro routes.
 - [Nano Banana n8n](https://github.com/Anil-matcha/nano-banana-3-n8n) — n8n node source for the live Pro routes.
+- [Neon Banana API and integrations](https://github.com/Anil-matcha/neon-banana-api) — related guide and MCP, ComfyUI, and n8n repos for Muapi's live Pro routes.
 
 ## Features
 
