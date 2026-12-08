@@ -24,18 +24,18 @@ class NanoBananaAPI:
         return response.json()
 
     def generate(self, prompt, aspect_ratio="1:1", resolution="1k"):
-        """Submit a Nano Banana 3 text-to-image job."""
+        """Submit a Nano Banana Pro text-to-image job."""
         return self._submit(
-            "nano-banana-3",
+            "nano-banana-pro",
             {"prompt": prompt, "aspect_ratio": aspect_ratio, "resolution": resolution},
         )
 
     def edit(self, prompt, images_list, aspect_ratio="1:1", resolution="1k"):
-        """Submit a Nano Banana 3 Edit job using up to eight public image URLs."""
+        """Submit a Nano Banana Pro Edit job using up to eight public image URLs."""
         if not images_list or len(images_list) > 8:
             raise ValueError("images_list must contain between 1 and 8 image URLs")
         return self._submit(
-            "nano-banana-3-edit",
+            "nano-banana-pro-edit",
             {
                 "prompt": prompt,
                 "images_list": images_list,

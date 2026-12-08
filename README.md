@@ -6,11 +6,11 @@
 
 Generate and edit images with the Nano Banana API through MuAPI. This repository includes a small Python client, runnable text-to-image and image-edit examples, and copy-paste cURL requests. MuAPI uses an asynchronous submit-and-poll workflow, so generation jobs return a request ID before the image is ready.
 
-Nano Banana 3 (Neon Banana), Google's next-generation image model, is available on MuAPI. The examples below use the `nano-banana-3` and `nano-banana-3-edit` routes.
+Nano Banana 3 remains unconfirmed and is not currently available through Muapi. This page tracks its status; the runnable examples use the live Nano Banana Pro routes until a Nano Banana 3 endpoint and request schema are published.
 
 ## Related Projects
 
-- [Nano Banana 3 API on MuAPI](https://muapi.ai/nano-banana-3)
+- [Nano Banana 3 API watchlist](https://muapi.ai/nano-banana-3) — current availability status.
 - [Nano Banana API](https://muapi.ai/nano-banana-api) — live family models, API details, and pricing.
 - [MuAPI API reference](https://muapi.ai/docs/api-reference)
 - [MuAPI API keys](https://muapi.ai/access-keys)
@@ -23,8 +23,8 @@ Nano Banana 3 (Neon Banana), Google's next-generation image model, is available 
 
 ## Features
 
-- Nano Banana 3 text-to-image generation.
-- Nano Banana 3 Edit instruction-based image editing.
+- Nano Banana Pro text-to-image generation.
+- Nano Banana Pro Edit instruction-based image editing.
 - Aspect-ratio and 1K, 2K, or 4K resolution options.
 - A reusable Python client with task polling and error handling.
 - Equivalent cURL requests for direct REST API use.
@@ -70,7 +70,7 @@ The result JSON includes the completed task status and generated image output UR
 
 ## Image editing
 
-Nano Banana 3 Edit takes an instruction and one or more publicly accessible source-image URLs. The endpoint accepts up to eight images.
+Nano Banana Pro Edit takes an instruction and one or more publicly accessible source-image URLs. The endpoint accepts up to eight images.
 
 To run the included edit example, set a public input image URL:
 
@@ -100,7 +100,7 @@ For local files, first upload the image using MuAPI's [file upload endpoint](htt
 Text-to-image:
 
 ```bash
-curl -X POST "https://api.muapi.ai/api/v1/nano-banana-3" \
+curl -X POST "https://api.muapi.ai/api/v1/nano-banana-pro" \
   -H "x-api-key: ${MUAPI_API_KEY}" \
   -H "Content-Type: application/json" \
   -d '{
@@ -113,7 +113,7 @@ curl -X POST "https://api.muapi.ai/api/v1/nano-banana-3" \
 Image edit:
 
 ```bash
-curl -X POST "https://api.muapi.ai/api/v1/nano-banana-3-edit" \
+curl -X POST "https://api.muapi.ai/api/v1/nano-banana-pro-edit" \
   -H "x-api-key: ${MUAPI_API_KEY}" \
   -H "Content-Type: application/json" \
   -d '{
@@ -137,8 +137,8 @@ Base URL: `https://api.muapi.ai/api/v1`
 
 | Workflow | Method and route | Required fields |
 | --- | --- | --- |
-| Text-to-image | `POST /nano-banana-3` | `prompt` |
-| Image editing | `POST /nano-banana-3-edit` | `prompt`, `images_list` |
+| Text-to-image | `POST /nano-banana-pro` | `prompt` |
+| Image editing | `POST /nano-banana-pro-edit` | `prompt`, `images_list` |
 | Poll for result | `GET /predictions/{request_id}/result` | Path parameter `request_id` |
 
 All requests use the `x-api-key` header. Submit endpoints accept JSON and return a request ID for polling.
