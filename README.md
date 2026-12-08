@@ -17,6 +17,9 @@ Nano Banana 3 (Neon Banana), Google's next-generation image model, is available 
 - [GPT Image 3 API](https://github.com/Anil-matcha/GPT-Image-3-API) — related image generation and editing examples.
 - [Awesome AI Image Models](https://github.com/Anil-matcha/awesome-ai-image-models) — compare image models and API providers.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — generative-media tools and workflows.
+- [Nano Banana MCP](https://github.com/Anil-matcha/nano-banana-3-mcp) — call the live Pro routes from MCP clients.
+- [Nano Banana ComfyUI](https://github.com/Anil-matcha/nano-banana-3-comfyui) — ComfyUI nodes for the live Pro routes.
+- [Nano Banana n8n](https://github.com/Anil-matcha/nano-banana-3-n8n) — n8n node source for the live Pro routes.
 
 ## Features
 
