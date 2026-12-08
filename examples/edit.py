@@ -1,4 +1,4 @@
-"""Edit an image with Nano Banana Pro Edit."""
+"""Edit an image with Nano Banana 3 Edit."""
 
 import os
 
